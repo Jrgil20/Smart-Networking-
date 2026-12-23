@@ -46,7 +46,14 @@ Smart-Networking es una plataforma que combina frontend React con lógica Web3 e
 - `src/`: código del frontend y componentes UI
 - `contracts/`: contrato Anchor y programa Rust en Solana
 - `Docs/`: documentación y registros de uso de IA
-- `Ai-Usage/`: historial de sesiones con IA, decisiones y cambios importantes
+
+### Variables de entorno
+
+Copia `.env.example` a `.env.local` y configura tus credenciales locales antes de iniciar el proyecto:
+
+```bash
+cp .env.example .env.local
+```
 
 ### Scripts útiles
 
